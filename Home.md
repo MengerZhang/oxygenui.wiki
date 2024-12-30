@@ -2,4 +2,4 @@ Welcome to the oxygenui wiki!
 
 ### Components:
 
-OuiButton
+[OuiButton](https://github.com/MengerZhang/oxygenui/wiki/OuiButton)
