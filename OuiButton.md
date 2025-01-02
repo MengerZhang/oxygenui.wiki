@@ -1,6 +1,6 @@
 OuiButton is button Widget Of OxygenUI
 
-Useage:
+Usage:
 ```dart
 OuiButton(
   children: [
