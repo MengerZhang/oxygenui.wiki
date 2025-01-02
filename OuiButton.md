@@ -19,13 +19,10 @@ Properties
 |height|double|Button Height|
 |radius|double|Button BorderRadius|
 |size|[OuiButtonSize](https://github.com/MengerZhang/oxygenui/wiki/OuiButton)|Button Size|
+|theme|[OuiButtonTheme](https://github.com/MengerZhang/oxygenui/wiki/OuiButton)|Button Theme|
+|color|[OuiColorSet](https://github.com/MengerZhang/oxygenui/wiki/OuiButton)|Button Color|
+|activeColor|[OuiColorSet](https://github.com/MengerZhang/oxygenui/wiki/OuiButton)|Button Active Color|
 
-  // Size
-  final OuiButtonSize size;
-  // Theme
-  final OuiButtonTheme theme;
-  // Color
-  final OuiColorSet? color;
   // Active Color
   final OuiColorSet? activeColor;
   // BoxShadow
