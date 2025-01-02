@@ -1,4 +1,4 @@
-OuiButton is button Widget Of OxygenUI
+Sure like what ur think, just a button
 
 Usage:
 ```dart
