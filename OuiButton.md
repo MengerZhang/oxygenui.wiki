@@ -15,16 +15,15 @@ OuiButton(
 Properties:
 |Name|Type|Description|
 |:---:|:---:|:---:|
-|width|double|Button Width|
-|height|double|Button Height|
-|radius|double|Button BorderRadius|
+|width|double?|Button Width|
+|height|double?|Button Height|
+|radius|double?|Button BorderRadius|
 |size|[OuiButtonSize](https://github.com/MengerZhang/oxygenui/wiki/OuiButton)|Button Size|
 |theme|[OuiButtonTheme](https://github.com/MengerZhang/oxygenui/wiki/OuiButton)|Button Theme|
-|color|[OuiColorSet](https://github.com/MengerZhang/oxygenui/wiki/OuiButton)|Button Color|
-|activeColor|[OuiColorSet](https://github.com/MengerZhang/oxygenui/wiki/OuiButton)|Button Active Color|
+|color|[OuiColorSet](https://github.com/MengerZhang/oxygenui/wiki/OuiButton)?|Button Color|
+|activeColor|[OuiColorSet](https://github.com/MengerZhang/oxygenui/wiki/OuiButton)?|Button Active Color|
+|boxShadow|List<BoxShadow>?||
 
-  // Active Color
-  final OuiColorSet? activeColor;
   // BoxShadow
   final List<BoxShadow>? boxShadow;
   // Gap between icon and text
