@@ -3,12 +3,8 @@ Sure like what ur think, just a button
 Usage:
 ```dart
 OuiButton(
-  children: [
-    Text(
-      "Button",
-      style: TextStyle(color: Colors.white),
-    )
-  ],
+  icon: Icon(Icons.add_circle_outline_rounded),
+  text: '完成',
 )
 ```
 
