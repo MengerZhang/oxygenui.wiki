@@ -17,9 +17,9 @@ Properties
 |:---:|:---:|:---:|
 |width|double|Button Width|
 |height|double|Button Height|
+|radius|double|Button BorderRadius|
+|size|[OuiButtonSize](https://github.com/MengerZhang/oxygenui/wiki/OuiButton)|Button Size|
 
-  // BorderRadius
-  final double? radius;
   // Size
   final OuiButtonSize size;
   // Theme
