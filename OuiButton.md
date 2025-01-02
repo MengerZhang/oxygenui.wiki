@@ -12,7 +12,7 @@ OuiButton(
 )
 ```
 
-Properties
+Properties:
 |Name|Type|Description|
 |:---:|:---:|:---:|
 |width|double|Button Width|
