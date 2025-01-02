@@ -22,10 +22,8 @@ Properties:
 |theme|[OuiButtonTheme](https://github.com/MengerZhang/oxygenui/wiki/OuiButton)|Button Theme|
 |color|[OuiColorSet](https://github.com/MengerZhang/oxygenui/wiki/OuiButton)?|Button Color|
 |activeColor|[OuiColorSet](https://github.com/MengerZhang/oxygenui/wiki/OuiButton)?|Button Active Color|
-|boxShadow|List<BoxShadow>?||
+|boxShadow|List<BoxShadow>?|Button BoxShadow|
 
-  // BoxShadow
-  final List<BoxShadow>? boxShadow;
   // Gap between icon and text
   final double? gap;
   // Click Event
